@@ -1,0 +1,151 @@
+
+
+
+            IIIII   M    M   BBBBB    IIIII    SSSSS   SSSSS
+              I     MM  MM   B    B     I      S       S
+              I     M MM M   BBBBBB     I      SSSSS   SSSSS
+              I     M    M   B    B     I          S       S
+            IIIII   M    M   BBBBB    IIIII    SSSSS   SSSSS
+
+                           PC - VERSION 5.4
+
+                 (c) märz - mai 1991 by thomas bauer
+
+
+
+1. Allgemeines
+==============
+
+Dieses Programm ist Public Domain, das heißt es darf von jedem kopiert und
+weitergegeben werden.
+Ein Veränderung des Programmcodes ohne Einverständnis des Autors ist nicht
+erlaubt.
+Programmiert wurde Imbiß mit Turbo Pascal 6.0.
+Sollten Sie Interesse am Source-Code haben, so können Sie diesen beim
+Autor ( Adresse steht am Ende der Doc. ) anfordern. Schicken Sie einen
+frankierten Rückumschlag (bitte genügend groß, damit eine Disketten hin-
+einpaßt) mit 20 DM an untenstehende Adresse. Sie erhalten dann in wenigen
+Tagen den Source-Code auf Diskette.
+Hinweis: Der Source-Code kann auch ohne Probleme mit TP 5 bzw 5.5
+         kompiliert werden.
+
+
+Sie erhalten dieses Programm mit zwei Files:
+
+                  IMBISS.EXE    ( der Programmcode )
+                  IMBISS.DOC    ( dieses Doc-File )
+
+
+
+2. Hardware Voraussetzung
+=========================
+
+Imbiß läuft auf einem IBM PC oder kompatiblen Rechner. Eine VGA Karte ist
+Voraussetzung.
+
+
+
+3. Spielanleitung
+=================
+
+In diesem Spiel sind Sie Besitzer einer Imbißbude. Ihr Ziel ist es, in
+wenigen Wochen möglichst viel Kapital zu machen. Zu Beginn des Spieles
+stehen ihnen 10 DM Startkapital zur Verfügung.
+Bei ihrem Handeln müssen Sie folgende Umstände in Betracht ziehen:
+      Temperatur
+      Händlerangebote
+      Wochentag bzw. Wochenende
+
+Starten Sie das Programm mit IMBISS.EXE.
+Das Programm erwartet nun eine Eingabe, wie lange Sie in ihrer Imbißbude
+arbeiten wollen.
+Mögliche Eingaben sind 2 bis 30.
+
+Am oberen Rand sehen Sie nun die Menüpunkte, die Sie mit den Funktions-
+tasten F1 - F6 aufrufen können:
+
+   F1 - Wareneinkauf
+   F2 - Preise für die Waren festlegen
+   F3 - Verkauf der Waren  
+   F4 - Kurze Spielanleitung
+   F5 - Infos zum Programm
+   F6 - Programmstop
+
+Die Funktionstasten im einzelnen:
+
+F1 - Wareneinkauf:
+Der Wareneinkauf ist nur einmal pro Tag möglich. Am Wochenende können Sie
+keine Waren einkaufen ( kaufen Sie am Freitag genügend ein, damit Sie am
+Samstag und Sonntag nicht leer dastehen).
+
+Beispiel:
+Kassenstand
+   :                           Ware
+   :                             :
+ 10.00  Wieviel Portionen SCHOKOLADENEIS
+     3  zu 33 Pfennigen ? _
+     :
+     :
+ derzeitiger
+Mengenbestand
+  der Ware
+
+Eingaben sind möglich von 0 bis 999.
+
+
+
+F2 - Preise festlegen:
+Hier legen Sie die Preise für die einzelnen Artikeln fest.
+Beachten Sie, daß Sie alle Preise in Pfennigen angeben müssen.
+
+Beispiel:
+
+                    derzeitiger Preis
+                           :
+                           :
+Preis für POMMES FRITES ( 250 ) ? _
+               :
+               :
+             Ware
+
+Eingaben sind möglich von 1 bis 9999.( 99.99 DM)
+
+
+
+F3 - Verkauf der Ware:
+Sehen Sie selbst !
+
+
+
+F4 - Anleitung:
+Wählen Sie diesen Menüpunkt an, um eine kurze Spielanleitung zu erhalten.
+
+
+
+F5 - Infos:
+Hier erhalten Sie einige Informationen zum Programm.
+
+F6 - Stop:
+Mit diesem Menüpunkt können Sie entweder das Spiel neu starten, oder ins
+DOS zurückkehren.
+Drücken Sie 'N' für einen Neustart, oder 'D' um das Programm zu verlassen.
+
+
+P.S.:
+Dieses Programm wird vielleicht einigen bekannt vorkommen, denn es wurde
+bereits im Jahre 1984 in der Zeitschrift HOMECOMPUTER abgedruckt.
+Der Autor war ein gewisser Oliver Schwald, der dieses Programm in Basic
+für den C64 schrieb.
+Im Laufe der Jahre habe ich dieses Programm nun bereits zweimal auf andere
+Computertypen übertragen (VZ 200, SCHNEIDER CPC), und nun liegt mit der
+Version 5.4 für den PC endgültig die letzte Version vor.
+Dieses Programm ist wirklich nichts weltbewegendes, aber ich hoffe Sie
+haben einige Zeit Spaß daran.
+Schreiben Sie mir, falls Sie Anregungen, Kritik usw. haben.
+
+  Thomas Bauer
+  Angerweg 1
+  8311 Loiching 2
+
+
+

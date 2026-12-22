@@ -1,0 +1,151 @@
+
+
+
+            IIIII   M    M   BBBBB    IIIII    SSSSS   SSSSS
+              I     MM  MM   B    B     I      S       S
+              I     M MM M   BBBBBB     I      SSSSS   SSSSS
+              I     M    M   B    B     I          S       S
+            IIIII   M    M   BBBBB    IIIII    SSSSS   SSSSS
+
+                           PC - VERSION 5.4
+
+                 (c) m„rz - mai 1991 by thomas bauer
+
+
+
+1. Allgemeines
+==============
+
+Dieses Programm ist Public Domain, das heiát es darf von jedem kopiert und
+weitergegeben werden.
+Ein Ver„nderung des Programmcodes ohne Einverst„ndnis des Autors ist nicht
+erlaubt.
+Programmiert wurde Imbiá mit Turbo Pascal 6.0.
+Sollten Sie Interesse am Source-Code haben, so k”nnen Sie diesen beim
+Autor ( Adresse steht am Ende der Doc. ) anfordern. Schicken Sie einen
+frankierten Rckumschlag (bitte gengend groá, damit eine Disketten hin-
+einpaát) mit 20 DM an untenstehende Adresse. Sie erhalten dann in wenigen
+Tagen den Source-Code auf Diskette.
+Hinweis: Der Source-Code kann auch ohne Probleme mit TP 5 bzw 5.5
+         kompiliert werden.
+
+
+Sie erhalten dieses Programm mit zwei Files:
+
+                  IMBISS.EXE    ( der Programmcode )
+                  IMBISS.DOC    ( dieses Doc-File )
+
+
+
+2. Hardware Voraussetzung
+=========================
+
+Imbiá l„uft auf einem IBM PC oder kompatiblen Rechner. Eine VGA Karte ist
+Voraussetzung.
+
+
+
+3. Spielanleitung
+=================
+
+In diesem Spiel sind Sie Besitzer einer Imbiábude. Ihr Ziel ist es, in
+wenigen Wochen m”glichst viel Kapital zu machen. Zu Beginn des Spieles
+stehen ihnen 10 DM Startkapital zur Verfgung.
+Bei ihrem Handeln mssen Sie folgende Umst„nde in Betracht ziehen:
+      Temperatur
+      H„ndlerangebote
+      Wochentag bzw. Wochenende
+
+Starten Sie das Programm mit IMBISS.EXE.
+Das Programm erwartet nun eine Eingabe, wie lange Sie in ihrer Imbiábude
+arbeiten wollen.
+M”gliche Eingaben sind 2 bis 30.
+
+Am oberen Rand sehen Sie nun die Menpunkte, die Sie mit den Funktions-
+tasten F1 - F6 aufrufen k”nnen:
+
+   F1 - Wareneinkauf
+   F2 - Preise fr die Waren festlegen
+   F3 - Verkauf der Waren  
+   F4 - Kurze Spielanleitung
+   F5 - Infos zum Programm
+   F6 - Programmstop
+
+Die Funktionstasten im einzelnen:
+
+F1 - Wareneinkauf:
+Der Wareneinkauf ist nur einmal pro Tag m”glich. Am Wochenende k”nnen Sie
+keine Waren einkaufen ( kaufen Sie am Freitag gengend ein, damit Sie am
+Samstag und Sonntag nicht leer dastehen).
+
+Beispiel:
+Kassenstand
+   :                           Ware
+   :                             :
+ 10.00  Wieviel Portionen SCHOKOLADENEIS
+     3  zu 33 Pfennigen ? _
+     :
+     :
+ derzeitiger
+Mengenbestand
+  der Ware
+
+Eingaben sind m”glich von 0 bis 999.
+
+
+
+F2 - Preise festlegen:
+Hier legen Sie die Preise fr die einzelnen Artikeln fest.
+Beachten Sie, daá Sie alle Preise in Pfennigen angeben mssen.
+
+Beispiel:
+
+                    derzeitiger Preis
+                           :
+                           :
+Preis fr POMMES FRITES ( 250 ) ? _
+               :
+               :
+             Ware
+
+Eingaben sind m”glich von 1 bis 9999.( 99.99 DM)
+
+
+
+F3 - Verkauf der Ware:
+Sehen Sie selbst !
+
+
+
+F4 - Anleitung:
+W„hlen Sie diesen Menpunkt an, um eine kurze Spielanleitung zu erhalten.
+
+
+
+F5 - Infos:
+Hier erhalten Sie einige Informationen zum Programm.
+
+F6 - Stop:
+Mit diesem Menpunkt k”nnen Sie entweder das Spiel neu starten, oder ins
+DOS zurckkehren.
+Drcken Sie 'N' fr einen Neustart, oder 'D' um das Programm zu verlassen.
+
+
+P.S.:
+Dieses Programm wird vielleicht einigen bekannt vorkommen, denn es wurde
+bereits im Jahre 1984 in der Zeitschrift HOMECOMPUTER abgedruckt.
+Der Autor war ein gewisser Oliver Schwald, der dieses Programm in Basic
+fr den C64 schrieb.
+Im Laufe der Jahre habe ich dieses Programm nun bereits zweimal auf andere
+Computertypen bertragen (VZ 200, SCHNEIDER CPC), und nun liegt mit der
+Version 5.4 fr den PC endgltig die letzte Version vor.
+Dieses Programm ist wirklich nichts weltbewegendes, aber ich hoffe Sie
+haben einige Zeit Spaá daran.
+Schreiben Sie mir, falls Sie Anregungen, Kritik usw. haben.
+
+  Thomas Bauer
+  Angerweg 1
+  8311 Loiching 2
+
+
+

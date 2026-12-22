@@ -27,6 +27,9 @@ Temperatur, Wochentag und deine Preise bestimmen, wie viele Kunden kommen.
 | `F6` | Neustart oder Ende |
 | `F7` | Chef-Taste: sieht nach Arbeit aus und „tippt“ nach einer Weile selbst |
 
+Die vollständige [Originalanleitung](docs/ANLEITUNG.txt) liegt bei. Die Chef-Taste
+erwähnt sie nicht.
+
 ## Spielen
 
 Benötigt [DOSBox](https://www.dosbox.com/). Das Original liegt bei:
@@ -53,7 +56,7 @@ Laufzeit aus der `IMBISS.EXE`, die daneben liegen muss.
 | Pfad | Inhalt |
 |---|---|
 | [`src/imbiss.pas`](src/imbiss.pas) | rekonstruierter Quelltext, übersetzbar |
-| [`original/`](original) | das unveränderte Programm |
+| [`original/`](original) | das unveränderte Programm mit `IMBISS.DOC` |
 | [`analyse/`](analyse) | Ghidra-Pseudocode und Disassembly |
 | [`assets/`](assets) | extrahierte VGA-Bilder und Textbildschirme |
 | [`tools/`](tools) | Ghidra-Exportskript, Extraktionsskript, Dockerfile |
@@ -82,9 +85,27 @@ und blinkendem Text.
 - **Backspace** löscht bei Zahleneingaben immer die ganze Zahl.
 - **Am Freitag** sind Eis und Cola im Einkauf teurer, Bratwurst und Pommes billiger.
 - **Der Titelbildschirm** wirbt für eine Mailbox.
+- **Der Stammbaum:** Laut Anleitung geht das Spiel auf ein C64-BASIC-Listing von
+  Oliver Schwald aus der Zeitschrift *Homecomputer* (1984) zurück.
+
+## Verwandtes
+
+[Steinheilig/Imbiss](https://github.com/Steinheilig/Imbiss) baut die Spielmechanik in
+Python nach, ohne Zugriff auf den Quelltext, und analysiert die optimale
+Verkaufsstrategie samt Vorgeschichte des Spiels.
 
 ## Herkunft und Rechte
 
-*IMBISS PC* wurde laut Programm als **Public Domain Software** veröffentlicht
-(IDN 001, 27.05.1991) und stammt von Thomas Bauer. Die Rekonstruktion entstand mit
-[Ghidra](https://ghidra-sre.org/) und [Claude Code](https://claude.com/claude-code).
+*IMBISS PC* stammt von Thomas Bauer. Die [Anleitung](docs/ANLEITUNG.txt) sagt dazu:
+
+> Dieses Programm ist Public Domain, das heißt es darf von jedem kopiert und
+> weitergegeben werden.
+> Ein Veränderung des Programmcodes ohne Einverständnis des Autors ist nicht
+> erlaubt.
+
+Den originalen Quelltext gab der Autor damals gegen 20 DM heraus. Der Quelltext in
+diesem Repo ist **nicht** dieser, sondern eine nachträgliche Rekonstruktion ohne
+Mitwirkung des Autors.
+
+Die Rekonstruktion entstand mit [Ghidra](https://ghidra-sre.org/) und
+[Claude Code](https://claude.com/claude-code).
