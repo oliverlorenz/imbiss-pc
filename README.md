@@ -11,6 +11,10 @@ Eine Imbissbuden-Simulation für DOS von **Thomas Bauer** aus dem Jahr 1991, aus
 
 <sub>Alle Bilder stammen aus dem neu übersetzten Programm, laufend in DOSBox.</sub>
 
+Eine Neuimplementierung für den Browser gibt es in
+[oliverlorenz/imbiss-web](https://github.com/oliverlorenz/imbiss-web):
+**[▶ im Browser spielen](https://oliverlorenz.github.io/imbiss-web/)**
+
 ## Das Spiel
 
 Du hast 10 DM, eine Imbissbude und 2 bis 30 Wochen Zeit. Kaufe Eis, Cola, Zigaretten,
